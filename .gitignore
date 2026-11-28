@@ -1,0 +1,17 @@
+# --- Python 快取與編譯檔 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# --- 影片 ---
+downloads/
+*.mp4
+
+# --- 作業系統自動生成的隱藏垃圾檔 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 外部程式 ---
+labelImg.exe
