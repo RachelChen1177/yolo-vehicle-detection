@@ -15,3 +15,13 @@ desktop.ini
 
 # --- 外部程式 ---
 labelImg.exe
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- 訓練資料集 ---
+car_dataset/
+
+# --- YOLO 訓練紀錄與模型權重 ---
+runs/
+*.pt
