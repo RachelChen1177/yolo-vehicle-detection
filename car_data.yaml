@@ -1,6 +1,6 @@
-path: ./car_dataset
-train: images/train
-val: images/val
+path: ./dataset
+train: autosplit_train.txt
+val: autosplit_val.txt
 
 names:
   0: car

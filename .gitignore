@@ -25,3 +25,6 @@ car_dataset/
 # --- YOLO 訓練紀錄與模型權重 ---
 runs/
 *.pt
+dataset/autosplit_train.txt
+dataset/autosplit_val.txt
+dataset/labels.cache
